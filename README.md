@@ -6,6 +6,10 @@ An end-to-end data analytics project developed using Microsoft Excel to evaluate
 
 The project transforms raw transactional data into reliable financial metrics, interactive visualisations and actionable business recommendations.
 
+## Dashboard Preview
+
+![NovaMart Retail Interactive Dashboard](./NovaMart_Dashboard_Preview.gif)
+
 ## Project Files
 
 - [Download Excel Project](./NovaMart_Retail_Sales_and_Profitability_Analysis_2025.xlsx)
